@@ -8,15 +8,15 @@
    "list": "top20",
    "file": "research_model_top20_recommendations.csv",
    "source_path": "operational/telemetry/gravebuster/pipeline/ihub/top20.py",
-   "sha256": "f058acad51e331737c4d10c03cd302bea297fefe1b63db3d1b73a865e62755a2",
+   "sha256": "a450855562f76cc3d23b09d080d019a6967724b270c2d808122abc335435e425",
    "rank_column": "recommendation_rank",
    "eligible_column": "recommendation_eligible",
    "meaning": "Top 20 recommendation view by empirical score, regenerated in this repo from live InferHub data (top20.py); gated rows stay visible, recommendation_eligible marks rows allowed into the operational shortlist. Capability is a carried-over low-confidence prior (see the sidecar JSON).",
-   "generated_at": "2026-12-03T13:17:25Z",
-   "code_commit": "453172a0bc0056b852144c039bf55a2a71cec262",
-   "snapshot_sha256": "f341187e1268801584c05848d08adde3f7f42c7045d5fbcaa37ac1946980d6fd",
+   "generated_at": "2026-12-04T19:41:18Z",
+   "code_commit": "05e5d155e58118a90872f37b67d88b0b211b267a",
+   "snapshot_sha256": "3fc9769f08431a709bdd160db2d01c517497e8e5a9ca5335426cbd8f787992a0",
    "sidecar_json": "research_model_top20_recommendations.json",
-   "sidecar_json_sha256": "bb9f9d5c50f5733bd4a4aa4eb664b5862ffe53c3352fa2ad45b556f38579a7d7",
+   "sidecar_json_sha256": "a80df3bdbab9a859e7ca591a8dd3432d2e10c6b4a9c50048e7decf4b7880fa63",
    "schema": "ihub-top20-recommendations/v1",
    "issue": "https://github.com/Pukujan/inference-recommendation-engine/issues/76"
   },
@@ -43,16 +43,16 @@
     "json": "research_model_frontier_recommendations.json"
    },
    "sha256": {
-    "research_model_frontier_recommendations.csv": "2bde065f395072251d2b18974109a667eceb0a650c874d725ac311fc5fa69b83",
-    "research_model_frontier_routes.csv": "feda92880ca4b777d5827589d6118d747d01ee9631e1c03bb72c406b69453549",
-    "research_model_frontier_recommendations.json": "94c997cf1d9cc5475b325f3d3b793aa990dba1a832b9d2622cb3f4ddd8e7a775"
+    "research_model_frontier_recommendations.csv": "1354302a1fed0ea2c84a0ae0024d948e08015e3c0d12e457a458221534e65a28",
+    "research_model_frontier_routes.csv": "883b6ec66821d9c8e1fa92d623f04eeaa86fbab6f7795038c24c4b06c6f6958f",
+    "research_model_frontier_recommendations.json": "cb701a0a20b3bfbdf87e0f84f99fa8b3e6661832b14921a09ae009d52ae8e5ea"
    },
    "schema": "ihub-frontier-recommendations/v1",
    "schema_file": "operational/telemetry/gravebuster/pipeline/ihub/schemas/frontier-recommendations.v1.schema.json",
    "generator": "operational/telemetry/gravebuster/pipeline/ihub/frontier.py",
-   "generated_at": "2026-12-03T13:17:25Z",
-   "code_commit": "453172a0bc0056b852144c039bf55a2a71cec262",
-   "snapshot_sha256": "f341187e1268801584c05848d08adde3f7f42c7045d5fbcaa37ac1946980d6fd",
+   "generated_at": "2026-12-04T19:41:17Z",
+   "code_commit": "05e5d155e58118a90872f37b67d88b0b211b267a",
+   "snapshot_sha256": "3fc9769f08431a709bdd160db2d01c517497e8e5a9ca5335426cbd8f787992a0",
    "rank_column": "frontier_rank",
    "eligible_column": "recommendation_eligible",
    "meaning": "Frontier / expensive tier, ranked capability first with live InferHub route prices. Separate from the cheap Top 20, which it never changes. Generated in this repo (not a verbatim copy).",
@@ -65,14 +65,14 @@
     "json": "research_model_utility_recommendations.json"
    },
    "sha256": {
-    "research_model_utility_recommendations.csv": "c92e90924db540dceee410dfe2a5c1d7e831c9f92d7cd5b0fb75da89e380862b",
-    "research_model_utility_recommendations.json": "4bba5a968b7df53db9fb681c19a5b42db545b55a2b6b26a5cd6ad009fbf21fd6"
+    "research_model_utility_recommendations.csv": "707f438bf31a1d472a5c26b47c0a48c4db710d0384e95dbbb985d71493bd9b17",
+    "research_model_utility_recommendations.json": "77325827eea46fb2e22745a7dfe53a20ddeaf3f88788d63112c9dbb8057e147b"
    },
    "schema": "ihub-utility-recommendations/v1",
    "generator": "operational/telemetry/gravebuster/pipeline/ihub/utility.py",
-   "generated_at": "2026-12-03T13:17:25Z",
-   "code_commit": "453172a0bc0056b852144c039bf55a2a71cec262",
-   "snapshot_sha256": "f341187e1268801584c05848d08adde3f7f42c7045d5fbcaa37ac1946980d6fd",
+   "generated_at": "2026-12-04T19:41:18Z",
+   "code_commit": "05e5d155e58118a90872f37b67d88b0b211b267a",
+   "snapshot_sha256": "3fc9769f08431a709bdd160db2d01c517497e8e5a9ca5335426cbd8f787992a0",
    "rank_column": "recommendation_rank",
    "eligible_column": "recommended",
    "meaning": "Utility tier: image-generation and multimodal families, ranked on availability and price. Admission is name match plus a record in model_licences.v1.json. The open_weight verdict is per row: a family with an unverified licence is listed with open_weight null and recommended false; closed families are excluded. Separate from the Top 20 and the frontier list, which it never changes.",
