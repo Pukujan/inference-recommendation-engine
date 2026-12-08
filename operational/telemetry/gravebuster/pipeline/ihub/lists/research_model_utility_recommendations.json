@@ -1,40 +1,40 @@
 {
  "schema": "ihub-utility-recommendations/v1",
  "hypothesis_notice": "Each row is a hypothesis, not a fact. Utility families are ranked on availability and price only, because they carry no capability or recency prior. The open_weight verdict is per row: true means a published licence and weights were verified, null means the family is listed but its licence is unverified (recommended stays false). Prices are live InferHub asks in USD per 1M tokens at generated_at; the served price can be higher.",
- "generated_at": "2026-12-08T00:28:06Z",
- "code_commit": "4beee66412c10b309b292f2e6a43b48072c5ffce",
+ "generated_at": "2026-12-08T22:19:46Z",
+ "code_commit": "18ddd2ceaa422c139f5cfb91fef574222a553575",
  "provenance": {
-  "snapshot_sha256": "6d066dc2c5685779474c051e8b59290e4ff0fb67c10687e4ad245f55fdfabfcb",
+  "snapshot_sha256": "157e407b1da1aa25e79783519088b8e43dd8cf292762c9b5a96f1744244e1a97",
   "sources": [
    {
     "endpoint": "catalog",
     "url": "https://inferhub.dev/api/catalog",
     "auth": "key",
     "method": "GET",
-    "fetched_at": "2026-12-08T00:28:04Z",
+    "fetched_at": "2026-12-08T22:19:45Z",
     "fetched_from": null,
-    "sha256": "6a2e2024a3cc861b8bd01626baba3190fb57b670983fe7a6059239f470c085f5",
-    "bytes": 247695
+    "sha256": "c1b2b84a8d7a1c7a397d5add4365d40a110ecfab164bed4cf64e0ddc2833e910",
+    "bytes": 250360
    },
    {
     "endpoint": "status",
     "url": "https://inferhub.dev/api/status",
     "auth": "public",
     "method": "GET",
-    "fetched_at": "2026-12-08T00:28:05Z",
+    "fetched_at": "2026-12-08T22:19:46Z",
     "fetched_from": null,
-    "sha256": "2fbaa3c0063593b225b0793b8d6c4c17f23bc6da574dcd3401ae99d83ccb4435",
-    "bytes": 561457
+    "sha256": "54a49c0329eeff093aaaf4fef134bed6ba6c6c08c4c9b234a88a69c955a62d83",
+    "bytes": 538158
    },
    {
     "endpoint": "market",
     "url": "https://inferhub.dev/api/market",
     "auth": "public",
     "method": "GET",
-    "fetched_at": "2026-12-08T00:28:05Z",
+    "fetched_at": "2026-12-08T22:19:46Z",
     "fetched_from": null,
-    "sha256": "750a529b00ca0c33d97bcebfd728d5be69e87af54a829df3d7381cd9ddf6d653",
-    "bytes": 56214
+    "sha256": "0e75c63134b08f2bc59e5ced3388427bcb6a0a6a255abefc59126f638f968873",
+    "bytes": 52752
    }
   ],
   "licence_map": {
@@ -91,13 +91,13 @@
    "catalog_availability_score_100": 43.79,
    "price_supply_availability_score_100": 100.0,
    "public_availability_7d_pct": 99.95,
-   "shortlist_score_100": 85.9322,
-   "price_regime": "near_free",
-   "supply_weighted_median_cost_usd_per_mtok": 0.097192,
+   "shortlist_score_100": 82.239,
+   "price_regime": "priced",
+   "supply_weighted_median_cost_usd_per_mtok": 0.117333,
    "best_route": "alicn/qwen3.8-omni-flash",
    "best_route_health": "healthy",
    "best_route_health_reasons": [
-    "model alias operational (24h 98.7%)",
+    "model alias operational (24h 95.95%)",
     "rail_state=operational"
    ],
    "best_route_min_ask_in": 0.0015,
