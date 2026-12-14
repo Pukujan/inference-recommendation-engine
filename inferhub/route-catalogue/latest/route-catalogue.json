@@ -2,7 +2,7 @@
  "schema": "ihub-route-catalogue/v1.1",
  "schema_file": "operational/telemetry/gravebuster/pipeline/ihub/schemas/route-catalogue.v1.schema.json",
  "hypothesis_notice": "Statuses, confidence and reliability_adjusted_rank are evidence-backed hypotheses from this account's own request logs and the live order book at generated_at, not facts or guarantees. Static list fields are copied from the 2026-09-22 lists unchanged. Prices are listed asks (USD per 1M tokens); served prices can be higher.",
- "generated_at": "2026-12-13T04:50:48Z",
+ "generated_at": "2026-12-14T04:51:10Z",
  "code_commit": "930463c714b6f0c78095a8fa4ed3332d9ce21a67",
  "evidence": {
   "request_log_coverage_end": "2026-10-07T08:47:48Z",
@@ -12,9 +12,9 @@
    "built_at": "2026-10-07T08:53:00Z"
   },
   "latest_catalog_fetch": {
-   "fetched_at": "2026-12-13T04:50:20.339Z",
-   "sha256": "38b8bf49e557118cb3179c57c6caf7463e2a75e8ae57170c2088ee4d342ee41c",
-   "raw_path": "catalog/2026-12-13/045020339Z-38b8bf49.json.zst",
+   "fetched_at": "2026-12-14T04:50:12.792Z",
+   "sha256": "3f57bc9fce2e1e0ff028fcbff4d5482430234a179bc150222886be7b89ba09cb",
+   "raw_path": "catalog/2026-12-14/045012792Z-3f57bc9f.json.zst",
    "dup_of_previous": false
   },
   "inputs_sha256": "55f833eaa08628eec51b5c07bbd2e492256f38a6c605ed8596bc54b22b273bae",
