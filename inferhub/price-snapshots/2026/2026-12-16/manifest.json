@@ -1,0 +1,76 @@
+{
+ "catalogue": {
+  "generated_at": "2026-12-17T04:54:21Z",
+  "routes": 91,
+  "schema": "ihub-route-catalogue/v1.1",
+  "schema_file": "operational/telemetry/gravebuster/pipeline/ihub/schemas/route-catalogue.v1.schema.json",
+  "schema_sha256": "5cfd69ebf37e1388d858ed4286d23e1b69e04918b4bdc14efd7f49cc641bb11e",
+  "status_counts": {
+   "degraded": 2,
+   "failing": 0,
+   "healthy": 5,
+   "insufficient_data": 84
+  }
+ },
+ "collector_git_sha": "930463c714b6f0c78095a8fa4ed3332d9ce21a67",
+ "day_et": "2026-12-16",
+ "files": {
+  "pricing.csv": {
+   "bytes": 179358,
+   "rows": 751,
+   "sha256": "19fefbf8107964592573b6c0070ca1ae532426171e0289899d45fbb292ca8d5f"
+  },
+  "providers.csv": {
+   "bytes": 1973,
+   "rows": 30,
+   "sha256": "827c33bfd59d6d0094e7f76213f603a608166cedf25841207abe88c9e84040c1"
+  },
+  "route-catalogue.csv": {
+   "bytes": 53870,
+   "rows": 91,
+   "sha256": "8f672183cf8276e2a83cf000e8d12400473223fa319b0f15f0b152b45c10f5d6"
+  },
+  "route-catalogue.json": {
+   "bytes": 358131,
+   "sha256": "a3f56884859ba7237e6e200f9438e7f488a15c3e92e20de32ba4a0a835526f13"
+  },
+  "route-daily-summary.csv": {
+   "bytes": 271,
+   "rows": 0,
+   "sha256": "cb0b6c7503296512b768e30274393e322f01172ddbb550770f9d7aaeba804756"
+  },
+  "route-reliability.csv": {
+   "bytes": 71492,
+   "rows": 120,
+   "sha256": "77df8a050d9360f3f96b2ef5d7c3435612874f64a165b9d9d58702ad45efa33b"
+  }
+ },
+ "generated_utc": "2026-12-17T04:54:21+00:00",
+ "note": "Asks are listed prices, not guaranteed; InferHub may route to a higher tier when cheaper sellers are at their concurrency limit. Served prices are in request logs.",
+ "raw_host": "gravebuster:/srv/agent-telemetry/data/inferhub/raw",
+ "schema": "ihub-daily-snapshot/v1",
+ "snapshot_utc": "2026-12-17T04:50:20.359Z",
+ "sources": {
+  "catalog": {
+   "bytes": 249663,
+   "endpoint": "catalog",
+   "fetched_at": "2026-12-17T04:50:20.359Z",
+   "path": "catalog/2026-12-17/045020359Z-8f491074.json.zst",
+   "sha256": "8f4910741fc1cede75454d73919735c273c7bb25b14067a248b9c80604b04b81",
+   "url": "https://inferhub.dev/api/catalog",
+   "zst_bytes": 29063,
+   "zst_sha256": "df7f8913eb02f5a6a5e2db95bd7f7c9b196de9c33753b579fdf1f83a6418338e"
+  },
+  "models": {
+   "bytes": 147712,
+   "endpoint": "models",
+   "fetched_at": "2026-12-17T03:55:28.152Z",
+   "path": "models/2026-12-17/035528152Z-39bf1fda.json.zst",
+   "sha256": "39bf1fda7793f333ee00fcec57b87c91a4e8bb7d6bdbf639e585371d5b23dd48",
+   "url": "https://api.inferhub.dev/v1/models",
+   "zst_bytes": 12746,
+   "zst_sha256": "2b9392fdc946a036877b0f7156dae63a82f327f1508d74a842c9051d230e48e8"
+  }
+ },
+ "units": "USD per 1M tokens; avail_count = seller accounts listed at that price tier"
+}
