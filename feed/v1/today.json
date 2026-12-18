@@ -1,21 +1,21 @@
 {
  "schema_version": "ire-feed/v1",
  "schema_url": "https://raw.githubusercontent.com/Pukujan/inference-recommendation-engine/data/ire-feed/feed/v1/schema.json",
- "generated_at": "2026-12-17T17:11:10Z",
- "day_et": "2026-12-17",
- "stale_after": "2026-12-19T05:11:09Z",
- "code_commit": "933b2b8dfa4fdeec91dc69ffb797bb86e47a48c2",
+ "generated_at": "2026-12-18T16:44:10Z",
+ "day_et": "2026-12-18",
+ "stale_after": "2026-12-20T04:44:09Z",
+ "code_commit": "04c2fdc86e8f6125ef7fd1fe11c6fe8cb9d5ee2c",
  "source_repo": "https://github.com/Pukujan/inference-recommendation-engine",
- "snapshot_sha256": "330a512fa573f8d05e7458a2ef32cffb0aecbd83e58d21c47977053bbeb83cbd",
+ "snapshot_sha256": "19ef716839ec041763276d9bb1c6b137cb3da9d1a34867023a98466999fa44b9",
  "sources": {
   "top20": {
    "file": "operational/telemetry/gravebuster/pipeline/ihub/lists/research_model_top20_recommendations.csv",
-   "sha256": "8ec5e1096f2f3ab2b7148693c6501eed70653fdda50803b5ad5b8f0ffe525574",
-   "sidecar_sha256": "03d75918898f34700b150e01e08cfec708c768a570504aa90e51c0da57572c2e"
+   "sha256": "91418485812a3a3021993beaf1e7bd416a4fa64a700f2a5f0e6214226c333455",
+   "sidecar_sha256": "90d22893056daea03d42175b6317b91ec9e425031a858ed5643c65c65a9fb5e3"
   },
   "frontier": {
    "file": "operational/telemetry/gravebuster/pipeline/ihub/lists/research_model_frontier_recommendations.json",
-   "sha256": "48bbcb12533d60ac64aea0940b80eb6f5da17e356358e1bdddf9cdf73b82c227"
+   "sha256": "1117f746c8569ac3648aefc1ed11009f9ad1f55aab6965f213882d0c0c029aac"
   },
   "licences": {
    "file": "operational/telemetry/gravebuster/pipeline/ihub/model_licences.v1.json",
@@ -23,8 +23,8 @@
   },
   "utility": {
    "file": "operational/telemetry/gravebuster/pipeline/ihub/lists/research_model_utility_recommendations.csv",
-   "sha256": "b9a3ec60668973ce0e0442778f7f407ba0ad29c6bb498e2c325f8a642208cffb",
-   "sidecar_sha256": "cec9593ad9970e642acc9df241aa36547cf45020f9e20b23fcc9b74affefd9af"
+   "sha256": "188811de1ab2696a6fd778391c903268bedcb74eb6830bff63336d55e73fd7e2",
+   "sidecar_sha256": "a53cb92b9dc253a9ccba6789a534cdb80a4af7ffcee8e7aa366176adae7e06b3"
   }
  },
  "open_weight_only": true,
@@ -35,8 +35,8 @@
  "tiers": {
   "cheap": {
    "list": "top20",
-   "as_of": "2026-12-17T17:11:09Z",
-   "snapshot_sha256": "330a512fa573f8d05e7458a2ef32cffb0aecbd83e58d21c47977053bbeb83cbd",
+   "as_of": "2026-12-18T16:44:09Z",
+   "snapshot_sha256": "19ef716839ec041763276d9bb1c6b137cb3da9d1a34867023a98466999fa44b9",
    "description": "Open-weight models from IRE's cheap Top 20, ranked; gated rows stay visible with their gate_reasons, recommended marks the usable ones.",
    "entries": [
     {
@@ -55,7 +55,7 @@
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.63%)",
+       "model alias operational (24h 99.83%)",
        "rail_state=operational"
       ]
      },
@@ -72,11 +72,11 @@
       "cbcn/deepseek-v4.1-flash",
       "alitp/deepseek-v4.1-flash",
       "ocg/deepseek-v4.1-flash",
-      "cp/cline-pass/deepseek-v4.1-flash",
       "cmc/deepseek/deepseek-v4.1-flash",
-      "cb/deepseek-v4.1-flash",
       "az/DeepSeek-V4.1-Flash",
+      "cb/deepseek-v4.1-flash",
       "fw/deepseek-v4p1-flash",
+      "cp/cline-pass/deepseek-v4.1-flash",
       "orca/deepseek/deepseek-v4.1-flash"
      ],
      "open_weight": true,
@@ -102,7 +102,7 @@
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.6%)",
+       "model alias operational (24h 99.7%)",
        "rail_state=operational"
       ]
      },
@@ -119,9 +119,9 @@
       "cbcn/glm-5.3-flash",
       "zai/glm-5.3-flash",
       "ocg/glm-5.3-flash",
-      "az/FW-GLM-5.3-Flash",
-      "cb/glm-5.3-flash",
       "cmc/z-ai/glm-5.3-flash",
+      "cb/glm-5.3-flash",
+      "az/FW-GLM-5.3-Flash",
       "cp/cline-pass/glm-5.3-flash",
       "cp/zai/glm-5.3-flash",
       "orca/z-ai/glm-5.3-flash",
@@ -150,7 +150,7 @@
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.15%)",
+       "model alias operational (24h 99.53%)",
        "rail_state=operational"
       ]
      },
@@ -184,15 +184,15 @@
      "gate_reasons": [],
      "best_route": "alitp/qwen3.8-flash",
      "price_usd_per_mtok": {
-      "input": 0.0426,
-      "output": 0.13348,
+      "input": 0.045,
+      "output": 0.141,
       "basis": "best route lowest listed ask at as_of"
      },
      "health": {
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.52%)",
+       "model alias operational (24h 98.08%)",
        "rail_state=operational"
       ]
      },
@@ -234,7 +234,7 @@
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 98.31%)",
+       "model alias operational (24h 99.76%)",
        "rail_state=operational"
       ]
      },
@@ -250,10 +250,10 @@
      "routes": [
       "cbcn/deepseek-v4-pro",
       "alitp/deepseek-v4-pro",
-      "cp/cline-pass/deepseek-v4-pro",
       "ds/deepseek-v4-pro",
       "az/DeepSeek-V4-Pro",
       "cmc/deepseek/deepseek-v4-pro",
+      "cp/cline-pass/deepseek-v4-pro",
       "ocg/deepseek-v4-pro",
       "orca/deepseek/deepseek-v4-pro"
      ],
@@ -280,7 +280,7 @@
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.6%)",
+       "model alias operational (24h 99.86%)",
        "rail_state=operational"
       ]
      },
@@ -312,61 +312,13 @@
       "url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE",
       "weights_url": "https://huggingface.co/zai-org/GLM-5.3"
      }
-    },
-    {
-     "rank": 7,
-     "model_family": "MiniMax M3",
-     "vendor": "MiniMax",
-     "recommended": true,
-     "gate_reasons": [],
-     "best_route": "cbcn/minimax-m3",
-     "price_usd_per_mtok": {
-      "input": 0.0573,
-      "output": 0.2292,
-      "basis": "best route lowest listed ask at as_of"
-     },
-     "health": {
-      "status": "healthy",
-      "confidence": "medium",
-      "reasons": [
-       "model alias operational (24h 96.91%)",
-       "rail_state=operational"
-      ]
-     },
-     "confidence": "low",
-     "tier": "mid",
-     "capability_score_100": 29.22,
-     "price_regime": "priced",
-     "system_prompt_handling": "upstream_note",
-     "preferred_endpoint": null,
-     "caveats": [
-      "InferHub rail note: Adds a short system note ahead of your system prompt (formatting guidance, plus an identity line when a known coding agent such as Claude Code or Codex is detected) and may reword agent and product identity wording inside it. You can turn this off per API key: Dashboard → API keys → Prompt filtering (with it off, this upstream may reject coding-agent prompts). Always applied: multiple system messages are merged into one, and \"You are a helpful assistant.\" is used when you send none."
-     ],
-     "routes": [
-      "cbcn/minimax-m3",
-      "mm/MiniMax-M3",
-      "mmcn/MiniMax-M3",
-      "ocg/minimax-m3",
-      "cb/minimax-m3",
-      "cmc/MiniMaxAI/MiniMax-M3",
-      "cp/cline-pass/minimax-m3",
-      "fw/minimax-m3",
-      "orca/minimax/minimax-m3",
-      "tctp/minimax-m3"
-     ],
-     "open_weight": true,
-     "licence": {
-      "name": "MiniMax Community License (commercial use has conditions)",
-      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3/blob/main/LICENSE",
-      "weights_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3"
-     }
     }
    ]
   },
   "frontier": {
    "list": "frontier",
-   "as_of": "2026-12-17T17:11:09Z",
-   "snapshot_sha256": "330a512fa573f8d05e7458a2ef32cffb0aecbd83e58d21c47977053bbeb83cbd",
+   "as_of": "2026-12-18T16:44:09Z",
+   "snapshot_sha256": "19ef716839ec041763276d9bb1c6b137cb3da9d1a34867023a98466999fa44b9",
    "description": "The strongest recommended open-weight models, capability first, each with its cheapest healthy route.",
    "entries": [
     {
@@ -385,7 +337,7 @@
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 98.31%)",
+       "model alias operational (24h 99.76%)",
        "rail_state=operational"
       ]
      },
@@ -402,12 +354,12 @@
       "alicn/deepseek-v4-pro-0813",
       "ali/deepseek-v4-pro-0813",
       "cbcn/deepseek-v4-pro",
-      "alitp/deepseek-v4-pro",
       "alitp/deepseek-v4-pro-0813",
+      "alitp/deepseek-v4-pro",
       "ds/deepseek-v4-pro",
-      "cp/cline-pass/deepseek-v4-pro",
       "az/DeepSeek-V4-Pro",
       "cmc/deepseek/deepseek-v4-pro",
+      "cp/cline-pass/deepseek-v4-pro",
       "ocg/deepseek-v4-pro",
       "orca/deepseek/deepseek-v4-pro",
       "tctp/deepseek-v4-pro-202606"
@@ -435,7 +387,7 @@
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.6%)",
+       "model alias operational (24h 99.86%)",
        "rail_state=operational"
       ]
      },
