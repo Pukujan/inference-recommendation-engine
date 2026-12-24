@@ -1,21 +1,21 @@
 {
  "schema_version": "ire-feed/v2",
  "schema_url": "https://raw.githubusercontent.com/Pukujan/inference-recommendation-engine/data/ire-feed/feed/v2/schema.json",
- "generated_at": "2026-12-23T17:52:03Z",
- "day_et": "2026-12-23",
- "stale_after": "2026-12-25T05:52:02Z",
- "code_commit": "10908090bbb4817b34e115542ecf79f708f9e2fd",
+ "generated_at": "2026-12-24T17:40:46Z",
+ "day_et": "2026-12-24",
+ "stale_after": "2026-12-26T05:40:45Z",
+ "code_commit": "2bafdd67d0b3df1b048c21a4b839ab8e1c3b38ce",
  "source_repo": "https://github.com/Pukujan/inference-recommendation-engine",
- "snapshot_sha256": "c0f62f0511b0688aeb91bca3fa4bdb98373d998c129441d43be0dccd8979c328",
+ "snapshot_sha256": "3b3efbdb872831fd703aa70f48d43ebfeb1889342efc851896327c306fc84988",
  "sources": {
   "top20": {
    "file": "operational/telemetry/gravebuster/pipeline/ihub/lists/research_model_top20_recommendations.csv",
-   "sha256": "b321331c6e8bea8806d4d661de6778957fdcc3058c8ec4cd7d1dc9e54d45b5d4",
-   "sidecar_sha256": "e8409d177eca1904cf3089db43fd3a2f6752c75209782d67fc45c47cc9f8190f"
+   "sha256": "995ceaed284eab8b36d5469fe0798187b11785ab7c04b1caa8a4eca6c968c5d6",
+   "sidecar_sha256": "678e2a680b962f78c4048cf17af4446f8b3768ee87b64da455db8c2b1bcf0cd2"
   },
   "frontier": {
    "file": "operational/telemetry/gravebuster/pipeline/ihub/lists/research_model_frontier_recommendations.json",
-   "sha256": "c4e048b1d42ac386811326cefb3b0f68f1f466c5f67cb2151233e305da86627c"
+   "sha256": "11c0d78cb134c9594cb6749d3ee6de18b1755cd6b169dfbae123e61085d619f7"
   },
   "licences": {
    "file": "operational/telemetry/gravebuster/pipeline/ihub/model_licences.v1.json",
@@ -23,8 +23,8 @@
   },
   "utility": {
    "file": "operational/telemetry/gravebuster/pipeline/ihub/lists/research_model_utility_recommendations.csv",
-   "sha256": "ac5755495f589de5e6f4ea7ca06097b837fce6f150c0b2cba640ee59b0156b49",
-   "sidecar_sha256": "7c3cdb724eeb46d4bc075d011f7085c07cd2087229f9546bbf9086692ffa60e1"
+   "sha256": "6ca978e7d0562f4a2f87b27fc9bb61d54ec039b4815fda197f6bd98e2bd51f41",
+   "sidecar_sha256": "39cef073ad3f2614fb233eb7a916e174fd6aff0eb1a3f6778749c14785562c71"
   }
  },
  "open_weight_only": true,
@@ -33,27 +33,76 @@
  "tiers": {
   "cheap": {
    "list": "top20",
-   "as_of": "2026-12-23T17:52:02Z",
-   "snapshot_sha256": "c0f62f0511b0688aeb91bca3fa4bdb98373d998c129441d43be0dccd8979c328",
+   "as_of": "2026-12-24T17:40:45Z",
+   "snapshot_sha256": "3b3efbdb872831fd703aa70f48d43ebfeb1889342efc851896327c306fc84988",
    "description": "Open-weight models from IRE's cheap Top 20, ranked; gated rows stay visible with their gate_reasons, recommended marks the usable ones.",
    "entries": [
     {
      "rank": 1,
-     "model_family": "DeepSeek V4.1 Flash",
-     "vendor": "DeepSeek",
+     "model_family": "GLM 5.3 Flash",
+     "vendor": "Z.ai",
      "recommended": true,
      "gate_reasons": [],
-     "best_route": "cbcn/deepseek-v4.1-flash",
+     "best_route": "cbcn/glm-5.3-flash",
      "price_usd_per_mtok": {
-      "input": 0.01545,
-      "output": 0.0618,
+      "input": 0.02145,
+      "output": 0.0715,
       "basis": "best route lowest listed ask at as_of"
      },
      "health": {
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.67%)",
+       "model alias operational (24h 99.7%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "top",
+     "capability_score_100": 41.807,
+     "price_regime": "near_free",
+     "system_prompt_handling": "upstream_note",
+     "preferred_endpoint": null,
+     "caveats": [
+      "InferHub rail note: Adds a short system note ahead of your system prompt (formatting guidance, plus an identity line when a known coding agent such as Claude Code or Codex is detected) and may reword agent and product identity wording inside it. You can turn this off per API key: Dashboard → API keys → Prompt filtering (with it off, this upstream may reject coding-agent prompts). Always applied: multiple system messages are merged into one, and \"You are a helpful assistant.\" is used when you send none."
+     ],
+     "routes": [
+      "cbcn/glm-5.3-flash",
+      "zai/glm-5.3-flash",
+      "cb/glm-5.3-flash",
+      "cmc/z-ai/glm-5.3-flash",
+      "ocg/glm-5.3-flash",
+      "vtp/zai/glm-5.3-flash",
+      "az/FW-GLM-5.3-Flash",
+      "cp/cline-pass/glm-5.3-flash",
+      "cp/zai/glm-5.3-flash",
+      "orca/z-ai/glm-5.3-flash",
+      "tctp/glm-5.3-flash"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "MIT",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/LICENSE",
+      "weights_url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+     }
+    },
+    {
+     "rank": 2,
+     "model_family": "DeepSeek V4.1 Flash",
+     "vendor": "DeepSeek",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "cbcn/deepseek-v4.1-flash",
+     "price_usd_per_mtok": {
+      "input": 0.01485,
+      "output": 0.0594,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 99.55%)",
        "rail_state=operational"
       ]
      },
@@ -70,13 +119,13 @@
       "cbcn/deepseek-v4.1-flash",
       "alicn/deepseek-v4.1-flash",
       "ali/deepseek-v4.1-flash",
-      "az/DeepSeek-V4.1-Flash",
+      "cmc/deepseek/deepseek-v4.1-flash",
       "alitp/deepseek-v4.1-flash",
+      "cb/deepseek-v4.1-flash",
       "ocg/deepseek-v4.1-flash",
       "fw/deepseek-v4p1-flash",
-      "cmc/deepseek/deepseek-v4.1-flash",
+      "az/DeepSeek-V4.1-Flash",
       "vtp/deepseek/deepseek-v4.1-flash",
-      "cb/deepseek-v4.1-flash",
       "cp/cline-pass/deepseek-v4.1-flash",
       "orca/deepseek/deepseek-v4.1-flash"
      ],
@@ -85,55 +134,6 @@
       "name": "MIT",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/LICENSE",
       "weights_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
-     }
-    },
-    {
-     "rank": 2,
-     "model_family": "GLM 5.3 Flash",
-     "vendor": "Z.ai",
-     "recommended": true,
-     "gate_reasons": [],
-     "best_route": "cbcn/glm-5.3-flash",
-     "price_usd_per_mtok": {
-      "input": 0.01935,
-      "output": 0.0645,
-      "basis": "best route lowest listed ask at as_of"
-     },
-     "health": {
-      "status": "healthy",
-      "confidence": "medium",
-      "reasons": [
-       "model alias operational (24h 99.48%)",
-       "rail_state=operational"
-      ]
-     },
-     "confidence": "low",
-     "tier": "top",
-     "capability_score_100": 41.807,
-     "price_regime": "near_free",
-     "system_prompt_handling": "upstream_note",
-     "preferred_endpoint": null,
-     "caveats": [
-      "InferHub rail note: Adds a short system note ahead of your system prompt (formatting guidance, plus an identity line when a known coding agent such as Claude Code or Codex is detected) and may reword agent and product identity wording inside it. You can turn this off per API key: Dashboard → API keys → Prompt filtering (with it off, this upstream may reject coding-agent prompts). Always applied: multiple system messages are merged into one, and \"You are a helpful assistant.\" is used when you send none."
-     ],
-     "routes": [
-      "cbcn/glm-5.3-flash",
-      "zai/glm-5.3-flash",
-      "ocg/glm-5.3-flash",
-      "cmc/z-ai/glm-5.3-flash",
-      "vtp/zai/glm-5.3-flash",
-      "az/FW-GLM-5.3-Flash",
-      "cb/glm-5.3-flash",
-      "cp/cline-pass/glm-5.3-flash",
-      "cp/zai/glm-5.3-flash",
-      "orca/z-ai/glm-5.3-flash",
-      "tctp/glm-5.3-flash"
-     ],
-     "open_weight": true,
-     "licence": {
-      "name": "MIT",
-      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/LICENSE",
-      "weights_url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
      }
     },
     {
@@ -152,7 +152,7 @@
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.11%)",
+       "model alias operational (24h 98.65%)",
        "rail_state=operational"
       ]
      },
@@ -186,15 +186,15 @@
      "gate_reasons": [],
      "best_route": "cbcn/deepseek-v4-flash",
      "price_usd_per_mtok": {
-      "input": 0.03674,
-      "output": 0.11022,
+      "input": 0.03916,
+      "output": 0.11748,
       "basis": "best route lowest listed ask at as_of"
      },
      "health": {
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.69%)",
+       "model alias operational (24h 99.81%)",
        "rail_state=operational"
       ]
      },
@@ -209,8 +209,8 @@
      ],
      "routes": [
       "cbcn/deepseek-v4-flash",
-      "az/DeepSeek-V4-Flash",
       "cmc/deepseek/deepseek-v4-flash",
+      "az/DeepSeek-V4-Flash",
       "orca/deepseek/deepseek-v4-flash"
      ],
      "open_weight": true,
@@ -222,71 +222,21 @@
     },
     {
      "rank": 5,
-     "model_family": "GLM 5.3",
-     "vendor": "Z.ai",
-     "recommended": true,
-     "gate_reasons": [],
-     "best_route": "cbcn/glm-5.3",
-     "price_usd_per_mtok": {
-      "input": 0.1386,
-      "output": 0.4356,
-      "basis": "best route lowest listed ask at as_of"
-     },
-     "health": {
-      "status": "healthy",
-      "confidence": "medium",
-      "reasons": [
-       "model alias operational (24h 99.39%)",
-       "rail_state=operational"
-      ]
-     },
-     "confidence": "low",
-     "tier": "top",
-     "capability_score_100": 44.777,
-     "price_regime": "priced",
-     "system_prompt_handling": "upstream_note",
-     "preferred_endpoint": null,
-     "caveats": [
-      "InferHub rail note: Adds a short system note ahead of your system prompt (formatting guidance, plus an identity line when a known coding agent such as Claude Code or Codex is detected) and may reword agent and product identity wording inside it. You can turn this off per API key: Dashboard → API keys → Prompt filtering (with it off, this upstream may reject coding-agent prompts). Always applied: multiple system messages are merged into one, and \"You are a helpful assistant.\" is used when you send none."
-     ],
-     "routes": [
-      "cbcn/glm-5.3",
-      "alicn/glm-5.3",
-      "ali/glm-5.3",
-      "zai/glm-5.3",
-      "ocg/glm-5.3",
-      "alitp/glm-5.3",
-      "cmc/zai-org/GLM-5.3",
-      "vtp/zai/glm-5.3",
-      "az/FW-GLM-5.3",
-      "cb/glm-5.3",
-      "cp/cline-pass/glm-5.3",
-      "orca/z-ai/glm-5.3"
-     ],
-     "open_weight": true,
-     "licence": {
-      "name": "GLM-5.3 License (MIT-style)",
-      "url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE",
-      "weights_url": "https://huggingface.co/zai-org/GLM-5.3"
-     }
-    },
-    {
-     "rank": 6,
      "model_family": "DeepSeek V4 Pro",
      "vendor": "DeepSeek",
      "recommended": true,
      "gate_reasons": [],
      "best_route": "cbcn/deepseek-v4-pro",
      "price_usd_per_mtok": {
-      "input": 0.10692,
-      "output": 0.32076,
+      "input": 0.11748,
+      "output": 0.35244,
       "basis": "best route lowest listed ask at as_of"
      },
      "health": {
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 98.18%)",
+       "model alias operational (24h 98.12%)",
        "rail_state=operational"
       ]
      },
@@ -302,8 +252,8 @@
      "routes": [
       "cbcn/deepseek-v4-pro",
       "alitp/deepseek-v4-pro",
-      "az/DeepSeek-V4-Pro",
       "ds/deepseek-v4-pro",
+      "az/DeepSeek-V4-Pro",
       "cmc/deepseek/deepseek-v4-pro",
       "cp/cline-pass/deepseek-v4-pro",
       "ocg/deepseek-v4-pro",
@@ -315,13 +265,63 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/LICENSE",
       "weights_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
      }
+    },
+    {
+     "rank": 6,
+     "model_family": "GLM 5.3",
+     "vendor": "Z.ai",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "cbcn/glm-5.3",
+     "price_usd_per_mtok": {
+      "input": 0.1834,
+      "output": 0.5764,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 98.92%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "top",
+     "capability_score_100": 44.777,
+     "price_regime": "priced",
+     "system_prompt_handling": "upstream_note",
+     "preferred_endpoint": null,
+     "caveats": [
+      "InferHub rail note: Adds a short system note ahead of your system prompt (formatting guidance, plus an identity line when a known coding agent such as Claude Code or Codex is detected) and may reword agent and product identity wording inside it. You can turn this off per API key: Dashboard → API keys → Prompt filtering (with it off, this upstream may reject coding-agent prompts). Always applied: multiple system messages are merged into one, and \"You are a helpful assistant.\" is used when you send none."
+     ],
+     "routes": [
+      "cbcn/glm-5.3",
+      "alicn/glm-5.3",
+      "zai/glm-5.3",
+      "ali/glm-5.3",
+      "cb/glm-5.3",
+      "ocg/glm-5.3",
+      "alitp/glm-5.3",
+      "cmc/zai-org/GLM-5.3",
+      "vtp/zai/glm-5.3",
+      "az/FW-GLM-5.3",
+      "cp/cline-pass/glm-5.3",
+      "orca/z-ai/glm-5.3"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "GLM-5.3 License (MIT-style)",
+      "url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE",
+      "weights_url": "https://huggingface.co/zai-org/GLM-5.3"
+     }
     }
    ]
   },
   "strongest_open": {
    "list": "frontier",
-   "as_of": "2026-12-23T17:52:02Z",
-   "snapshot_sha256": "c0f62f0511b0688aeb91bca3fa4bdb98373d998c129441d43be0dccd8979c328",
+   "as_of": "2026-12-24T17:40:45Z",
+   "snapshot_sha256": "3b3efbdb872831fd703aa70f48d43ebfeb1889342efc851896327c306fc84988",
    "description": "The strongest recommended open-weight models, capability first, each with its cheapest healthy route.",
    "entries": [
     {
@@ -340,7 +340,7 @@
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 98.18%)",
+       "model alias operational (24h 98.12%)",
        "rail_state=operational"
       ]
      },
@@ -356,11 +356,11 @@
      "routes": [
       "alicn/deepseek-v4-pro-0813",
       "cbcn/deepseek-v4-pro",
-      "alitp/deepseek-v4-pro-0813",
       "alitp/deepseek-v4-pro",
       "ali/deepseek-v4-pro-0813",
-      "az/DeepSeek-V4-Pro",
+      "alitp/deepseek-v4-pro-0813",
       "ds/deepseek-v4-pro",
+      "az/DeepSeek-V4-Pro",
       "cmc/deepseek/deepseek-v4-pro",
       "cp/cline-pass/deepseek-v4-pro",
       "ocg/deepseek-v4-pro",
@@ -382,15 +382,15 @@
      "gate_reasons": [],
      "best_route": "cbcn/glm-5.3",
      "price_usd_per_mtok": {
-      "input": 0.1386,
-      "output": 0.4356,
+      "input": 0.1834,
+      "output": 0.5764,
       "basis": "best route lowest listed ask at as_of"
      },
      "health": {
       "status": "healthy",
       "confidence": "medium",
       "reasons": [
-       "model alias operational (24h 99.39%)",
+       "model alias operational (24h 98.92%)",
        "rail_state=operational"
       ]
      },
@@ -406,13 +406,13 @@
      "routes": [
       "cbcn/glm-5.3",
       "alicn/glm-5.3",
-      "ali/glm-5.3",
       "zai/glm-5.3",
+      "ali/glm-5.3",
+      "cb/glm-5.3",
       "ocg/glm-5.3",
       "alitp/glm-5.3",
       "cmc/zai-org/GLM-5.3",
       "vtp/zai/glm-5.3",
-      "cb/glm-5.3",
       "cp/cline-pass/glm-5.3",
       "orca/z-ai/glm-5.3"
      ],
@@ -422,13 +422,59 @@
       "url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE",
       "weights_url": "https://huggingface.co/zai-org/GLM-5.3"
      }
+    },
+    {
+     "rank": 3,
+     "model_family": "MiMo V2.6 Pro",
+     "vendor": "Xiaomi",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "cbcn/mimo-v2.6-pro",
+     "price_usd_per_mtok": {
+      "input": 0.087,
+      "output": 0.174,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 91.25%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "upper_mid",
+     "capability_score_100": 66.0,
+     "price_regime": "under_policy",
+     "system_prompt_handling": "upstream_note",
+     "preferred_endpoint": null,
+     "caveats": [
+      "InferHub rail note: Adds a short system note ahead of your system prompt (formatting guidance, plus an identity line when a known coding agent such as Claude Code or Codex is detected) and may reword agent and product identity wording inside it. You can turn this off per API key: Dashboard → API keys → Prompt filtering (with it off, this upstream may reject coding-agent prompts). Always applied: multiple system messages are merged into one, and \"You are a helpful assistant.\" is used when you send none.",
+      "only 1 seller at the cheapest ask; served price may be higher"
+     ],
+     "routes": [
+      "cbcn/mimo-v2.6-pro",
+      "mimotp/mimo-v2.6-pro",
+      "cmc/xiaomi/mimo-v2.6-pro",
+      "cp/cline-pass/mimo-v2.6-pro",
+      "mimo/mimo-v2.6-pro",
+      "ocg/mimo-v2.6-pro",
+      "orca/xiaomi/mimo-v2.6-pro"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "MIT",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
+      "weights_url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL"
+     }
     }
    ]
   },
   "utility": {
    "list": "utility",
-   "as_of": "2026-12-23T17:52:02Z",
-   "snapshot_sha256": "c0f62f0511b0688aeb91bca3fa4bdb98373d998c129441d43be0dccd8979c328",
+   "as_of": "2026-12-24T17:40:46Z",
+   "snapshot_sha256": "3b3efbdb872831fd703aa70f48d43ebfeb1889342efc851896327c306fc84988",
    "description": "Image-generation and multimodal families, ranked on availability and price. open_weight is the verdict for the family: true (verified licence and weights) or null (listed, licence unverified, never recommended). No closed family is listed.",
    "entries": [
     {
@@ -438,7 +484,6 @@
      "utility_kind": "omni",
      "recommended": false,
      "gate_reasons": [
-      "not_routing_eligible",
       "open_weight_unverified"
      ],
      "best_route": "alicn/qwen3.8-omni-flash",
@@ -448,10 +493,11 @@
       "basis": "best route lowest listed ask at as_of"
      },
      "health": {
-      "status": "degraded",
+      "status": "healthy",
       "confidence": null,
       "reasons": [
-       "model alias_state=major_outage (24h 86.23%), model-wide signal"
+       "model alias operational (24h 92.18%)",
+       "rail_state=operational"
       ]
      },
      "routes": [
