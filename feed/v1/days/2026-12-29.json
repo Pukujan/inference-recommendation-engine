@@ -1,0 +1,413 @@
+{
+ "schema_version": "ire-feed/v1",
+ "schema_url": "https://raw.githubusercontent.com/Pukujan/inference-recommendation-engine/data/ire-feed/feed/v1/schema.json",
+ "generated_at": "2026-12-29T18:45:05Z",
+ "day_et": "2026-12-29",
+ "stale_after": "2026-12-31T06:45:04Z",
+ "code_commit": "deffad6b8653f60d207e713a80ef3198503189b6",
+ "source_repo": "https://github.com/Pukujan/inference-recommendation-engine",
+ "snapshot_sha256": "c484ba01732a30095a82931805e999e8a4424250323fda6b88ce81f99378df73",
+ "sources": {
+  "top20": {
+   "file": "operational/telemetry/gravebuster/pipeline/ihub/lists/research_model_top20_recommendations.csv",
+   "sha256": "8c75e31859eb33d0f42a9ece41dccebaaf1d2f1ca9cdef67008917a0dc6b3986",
+   "sidecar_sha256": "c9a66de3ff453b66e2aedc0850e119f9b24e5ed1f2c3c5e190c87a4cd731c3e2"
+  },
+  "frontier": {
+   "file": "operational/telemetry/gravebuster/pipeline/ihub/lists/research_model_frontier_recommendations.json",
+   "sha256": "fcaff7235548609d6f8aa718b6d7dcc357348f2ffbf388eafb2adb15c2c84f36"
+  },
+  "licences": {
+   "file": "operational/telemetry/gravebuster/pipeline/ihub/model_licences.v1.json",
+   "sha256": "26ab3ea4c66b30032d096be9bbe74a8de5a24891a59311b92d9714d143c16445"
+  },
+  "utility": {
+   "file": "operational/telemetry/gravebuster/pipeline/ihub/lists/research_model_utility_recommendations.csv",
+   "sha256": "d14c4f6c7458e5af33bd08a779f91775b9a32e44983d304c0e0b7ea70056f416",
+   "sidecar_sha256": "af0045ac1cc3b917916b4cdc3bbb3d9ec5b98701ecc2105c2f6ebbdcc52b4624"
+  }
+ },
+ "open_weight_only": true,
+ "licences_url": "https://github.com/Pukujan/inference-recommendation-engine/blob/main/operational/telemetry/gravebuster/pipeline/ihub/model_licences.v1.json",
+ "notice": "Read-only daily picks from IRE. The cheap and strongest_open tiers are open-weight models only; every entry there has open_weight true and names its licence and where the weights are published. The utility tier (image and multimodal models) records the open-weight verdict per entry: open_weight true when a published licence and weights were verified, open_weight null when the family is listed but its licence is unverified (such a row is never recommended). No closed-weight family appears in any tier. Prices are the lowest listed ask in USD per 1M tokens at as_of (the served price can be higher), health is InferHub's public, platform-wide status, and capability is a low-confidence prior. Bring your own InferHub key; this feed never contains one. Treat the feed as stale after stale_after.",
+ "deprecated": "Use feed/v2. In v1 the frontier tier now holds the strongest open-weight models; closed models are no longer published.",
+ "superseded_by": "https://raw.githubusercontent.com/Pukujan/inference-recommendation-engine/data/ire-feed/feed/v2/today.json",
+ "tiers": {
+  "cheap": {
+   "list": "top20",
+   "as_of": "2026-12-29T18:45:04Z",
+   "snapshot_sha256": "c484ba01732a30095a82931805e999e8a4424250323fda6b88ce81f99378df73",
+   "description": "Open-weight models from IRE's cheap Top 20, ranked; gated rows stay visible with their gate_reasons, recommended marks the usable ones.",
+   "entries": [
+    {
+     "rank": 1,
+     "model_family": "DeepSeek V4.1 Flash",
+     "vendor": "DeepSeek",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "alicn/deepseek-v4.1-flash",
+     "price_usd_per_mtok": {
+      "input": 0.0015,
+      "output": 0.006,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 99.84%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "upper_mid",
+     "capability_score_100": 39.456,
+     "price_regime": "near_free",
+     "system_prompt_handling": "unspecified",
+     "preferred_endpoint": null,
+     "caveats": [],
+     "routes": [
+      "alicn/deepseek-v4.1-flash",
+      "alitp/deepseek-v4.1-flash",
+      "ocg/deepseek-v4.1-flash",
+      "ali/deepseek-v4.1-flash",
+      "cmc/deepseek/deepseek-v4.1-flash",
+      "cbcn/deepseek-v4.1-flash",
+      "fw/deepseek-v4p1-flash",
+      "vtp/deepseek/deepseek-v4.1-flash",
+      "az/DeepSeek-V4.1-Flash",
+      "cb/deepseek-v4.1-flash",
+      "orca/deepseek/deepseek-v4.1-flash"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "MIT",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/LICENSE",
+      "weights_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+     }
+    },
+    {
+     "rank": 2,
+     "model_family": "GLM 5.3 Flash",
+     "vendor": "Z.ai",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "zai/glm-5.3-flash",
+     "price_usd_per_mtok": {
+      "input": 0.00015,
+      "output": 0.0005,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 99.62%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "top",
+     "capability_score_100": 41.807,
+     "price_regime": "near_free",
+     "system_prompt_handling": "unspecified",
+     "preferred_endpoint": null,
+     "caveats": [],
+     "routes": [
+      "zai/glm-5.3-flash",
+      "cmc/z-ai/glm-5.3-flash",
+      "cbcn/glm-5.3-flash",
+      "ocg/glm-5.3-flash",
+      "vtp/zai/glm-5.3-flash",
+      "az/FW-GLM-5.3-Flash",
+      "cb/glm-5.3-flash",
+      "orca/z-ai/glm-5.3-flash",
+      "tctp/glm-5.3-flash"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "MIT",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/LICENSE",
+      "weights_url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+     }
+    },
+    {
+     "rank": 3,
+     "model_family": "Qwen3.8 Flash",
+     "vendor": "Alibaba/Qwen",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "alicn/qwen3.8-flash",
+     "price_usd_per_mtok": {
+      "input": 0.00525,
+      "output": 0.01645,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 99.71%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "upper_mid",
+     "capability_score_100": 39.822,
+     "price_regime": "near_free",
+     "system_prompt_handling": "unspecified",
+     "preferred_endpoint": null,
+     "caveats": [],
+     "routes": [
+      "alicn/qwen3.8-flash",
+      "alitp/qwen3.8-flash",
+      "ali/qwen3.8-flash",
+      "ocg/qwen3.8-flash",
+      "cmc/Qwen/Qwen3.8-Flash",
+      "orca/qwen/qwen3.8-flash"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "Qwen Community License 1.0",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE",
+      "weights_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+     }
+    },
+    {
+     "rank": 4,
+     "model_family": "DeepSeek V4 Flash",
+     "vendor": "DeepSeek",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "cmc/deepseek/deepseek-v4-flash",
+     "price_usd_per_mtok": {
+      "input": 0.03036,
+      "output": 0.09108,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 99.59%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "upper_mid",
+     "capability_score_100": 34.839,
+     "price_regime": "priced",
+     "system_prompt_handling": "unspecified",
+     "preferred_endpoint": null,
+     "caveats": [],
+     "routes": [
+      "cmc/deepseek/deepseek-v4-flash",
+      "cbcn/deepseek-v4-flash",
+      "az/DeepSeek-V4-Flash",
+      "orca/deepseek/deepseek-v4-flash"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "MIT",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/main/LICENSE",
+      "weights_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+     }
+    },
+    {
+     "rank": 5,
+     "model_family": "GLM 5.3",
+     "vendor": "Z.ai",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "alitp/glm-5.3",
+     "price_usd_per_mtok": {
+      "input": 0.1806,
+      "output": 0.5676,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 99.58%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "top",
+     "capability_score_100": 44.777,
+     "price_regime": "priced",
+     "system_prompt_handling": "unspecified",
+     "preferred_endpoint": null,
+     "caveats": [],
+     "routes": [
+      "alitp/glm-5.3",
+      "alicn/glm-5.3",
+      "zai/glm-5.3",
+      "cbcn/glm-5.3",
+      "ali/glm-5.3",
+      "ocg/glm-5.3",
+      "cmc/zai-org/GLM-5.3",
+      "vtp/zai/glm-5.3",
+      "az/FW-GLM-5.3",
+      "cb/glm-5.3",
+      "orca/z-ai/glm-5.3"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "GLM-5.3 License (MIT-style)",
+      "url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE",
+      "weights_url": "https://huggingface.co/zai-org/GLM-5.3"
+     }
+    }
+   ]
+  },
+  "frontier": {
+   "list": "frontier",
+   "as_of": "2026-12-29T18:45:04Z",
+   "snapshot_sha256": "c484ba01732a30095a82931805e999e8a4424250323fda6b88ce81f99378df73",
+   "description": "The strongest recommended open-weight models, capability first, each with its cheapest healthy route.",
+   "entries": [
+    {
+     "rank": 1,
+     "model_family": "DeepSeek V4 Pro",
+     "vendor": "DeepSeek",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "alicn/deepseek-v4-pro-0813",
+     "price_usd_per_mtok": {
+      "input": 0.0066,
+      "output": 0.0198,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 99.85%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "top",
+     "capability_score_100": 72.0,
+     "price_regime": "under_policy",
+     "system_prompt_handling": "unspecified",
+     "preferred_endpoint": null,
+     "caveats": [
+      "route variant '0813' (same model family, different upstream id)"
+     ],
+     "routes": [
+      "alicn/deepseek-v4-pro-0813",
+      "alitp/deepseek-v4-pro",
+      "ali/deepseek-v4-pro-0813",
+      "alitp/deepseek-v4-pro-0813",
+      "cbcn/deepseek-v4-pro",
+      "ds/deepseek-v4-pro",
+      "ocg/deepseek-v4-pro",
+      "az/DeepSeek-V4-Pro",
+      "cmc/deepseek/deepseek-v4-pro",
+      "orca/deepseek/deepseek-v4-pro",
+      "tctp/deepseek-v4-pro-202606"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "MIT",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/LICENSE",
+      "weights_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+     }
+    },
+    {
+     "rank": 2,
+     "model_family": "GLM 5.3",
+     "vendor": "Z.ai",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "alitp/glm-5.3",
+     "price_usd_per_mtok": {
+      "input": 0.1806,
+      "output": 0.5676,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 99.58%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "upper_mid",
+     "capability_score_100": 67.0,
+     "price_regime": "over_policy",
+     "system_prompt_handling": "unspecified",
+     "preferred_endpoint": null,
+     "caveats": [],
+     "routes": [
+      "alitp/glm-5.3",
+      "alicn/glm-5.3",
+      "zai/glm-5.3",
+      "cbcn/glm-5.3",
+      "ali/glm-5.3",
+      "ocg/glm-5.3",
+      "cmc/zai-org/GLM-5.3",
+      "vtp/zai/glm-5.3",
+      "cb/glm-5.3",
+      "orca/z-ai/glm-5.3"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "GLM-5.3 License (MIT-style)",
+      "url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE",
+      "weights_url": "https://huggingface.co/zai-org/GLM-5.3"
+     }
+    },
+    {
+     "rank": 3,
+     "model_family": "MiMo V2.6 Pro",
+     "vendor": "Xiaomi",
+     "recommended": true,
+     "gate_reasons": [],
+     "best_route": "mimotp/mimo-v2.6-pro",
+     "price_usd_per_mtok": {
+      "input": 0.0435,
+      "output": 0.087,
+      "basis": "best route lowest listed ask at as_of"
+     },
+     "health": {
+      "status": "healthy",
+      "confidence": "medium",
+      "reasons": [
+       "model alias operational (24h 95.98%)",
+       "rail_state=operational"
+      ]
+     },
+     "confidence": "low",
+     "tier": "upper_mid",
+     "capability_score_100": 66.0,
+     "price_regime": "under_policy",
+     "system_prompt_handling": "unspecified",
+     "preferred_endpoint": null,
+     "caveats": [
+      "only 1 seller at the cheapest ask; served price may be higher"
+     ],
+     "routes": [
+      "mimotp/mimo-v2.6-pro",
+      "cbcn/mimo-v2.6-pro",
+      "ocg/mimo-v2.6-pro",
+      "mimo/mimo-v2.6-pro",
+      "cmc/xiaomi/mimo-v2.6-pro",
+      "orca/xiaomi/mimo-v2.6-pro"
+     ],
+     "open_weight": true,
+     "licence": {
+      "name": "MIT",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
+      "weights_url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL"
+     }
+    }
+   ]
+  }
+ }
+}
