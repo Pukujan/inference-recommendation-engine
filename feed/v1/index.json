@@ -1,13 +1,18 @@
 {
  "schema_version": "ire-feed/v1",
- "generated_at": "2026-12-29T18:45:05Z",
+ "generated_at": "2026-12-30T18:24:03Z",
  "today": {
   "url": "https://raw.githubusercontent.com/Pukujan/inference-recommendation-engine/data/ire-feed/feed/v1/today.json",
-  "day_et": "2026-12-29",
-  "stale_after": "2026-12-31T06:45:04Z"
+  "day_et": "2026-12-30",
+  "stale_after": "2027-01-01T06:24:02Z"
  },
  "schema": "https://raw.githubusercontent.com/Pukujan/inference-recommendation-engine/data/ire-feed/feed/v1/schema.json",
  "days": [
+  {
+   "day_et": "2026-12-30",
+   "url": "https://raw.githubusercontent.com/Pukujan/inference-recommendation-engine/data/ire-feed/feed/v1/days/2026-12-30.json",
+   "sha256": "deb27da47f3f821ea8e48f5dd2d2c5da631eecb523656e46272742f0c4daa20d"
+  },
   {
    "day_et": "2026-12-29",
    "url": "https://raw.githubusercontent.com/Pukujan/inference-recommendation-engine/data/ire-feed/feed/v1/days/2026-12-29.json",
